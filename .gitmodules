@@ -1,0 +1,3 @@
+[submodule "origin-sources"]
+	path = origin-sources
+	url = https://github.com/greenhandzdl/nekro-agent-toolkit.wiki.git
