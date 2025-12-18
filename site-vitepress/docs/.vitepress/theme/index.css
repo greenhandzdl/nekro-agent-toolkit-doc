@@ -1,0 +1,36 @@
+:root{
+  --glass-bg: rgba(255,255,255,0.06);
+  --glass-border: rgba(255,255,255,0.12);
+  --glass-accent: rgba(255,255,255,0.08);
+  --glass-blur: 12px;
+}
+
+.vp-page {
+  padding: 36px;
+}
+
+.glass-card{
+  background: linear-gradient(135deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+  border: 1px solid var(--glass-border);
+  border-radius: 14px;
+  padding: 24px;
+  backdrop-filter: blur(var(--glass-blur));
+  box-shadow: 0 8px 28px rgba(0,0,0,0.35);
+}
+
+.hero--glass{
+  margin: 24px 0;
+  padding: 36px;
+  border-radius: 18px;
+  background: radial-gradient(1200px 400px at 10% 10%, rgba(255,255,255,0.03), transparent), var(--glass-bg);
+  border: 1px solid rgba(255,255,255,0.06);
+  backdrop-filter: blur(14px) saturate(120%);
+}
+
+.btn-accent{
+  background: linear-gradient(90deg,#7dd3fc,#60a5fa);
+  color: #06283D;
+  padding: 8px 14px;
+  border-radius: 10px;
+  text-decoration: none;
+}
